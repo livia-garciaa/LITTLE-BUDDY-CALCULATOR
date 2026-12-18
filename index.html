@@ -1,0 +1,237 @@
+<!-- Copyright © 2026 Lívia Garcia — LIMEN Lab Criativo. Todos os direitos reservados. -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f0ff">
+  <meta name="author" content="Lívia Garcia">
+  <meta name="copyright" content="© 2026 Lívia Garcia — LIMEN Lab Criativo. Todos os direitos reservados.">
+  <meta name="description" content="Little Buddy — entre em dimensões mágicas, conheça criaturas encantadoras e faça contas com companhia.">
+  <title>Little Buddy | LIMEN Lab Criativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body data-world="home" data-screen="home" data-palette="original">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" id="brand-home" aria-label="LIMEN — voltar ao início">
+        <span class="brand-mark">L</span>
+        <span class="brand-lockup">
+          <span class="brand-name">LIMEN<span class="brand-separator">/</span><span class="brand-subtitle">LAB CRIATIVO</span></span>
+        </span>
+      </a>
+      <div class="topbar-right">
+        <span class="project-tag"><span class="tag-dot"></span> PROJETO 001</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- TELA 1: PORTAL DE ENTRADA -->
+      <section class="screen home-screen is-visible" id="screen-home" aria-labelledby="home-title">
+        <div class="home-creature home-creature-nubi" aria-hidden="true">
+          <svg viewBox="0 0 120 120" role="presentation">
+            <defs><linearGradient id="nubi-home" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e0d5fb"/><stop offset="1" stop-color="#a99be0"/></linearGradient></defs>
+            <circle cx="60" cy="58" r="35" fill="url(#nubi-home)"/>
+            <circle cx="35" cy="48" r="17" fill="#c7b9ef"/><circle cx="49" cy="29" r="16" fill="#d8ccf6"/><circle cx="72" cy="27" r="16" fill="#d8ccf6"/><circle cx="88" cy="47" r="16" fill="#b7a9e7"/>
+            <ellipse cx="47" cy="60" rx="4" ry="6" fill="#37315d"/><ellipse cx="73" cy="60" rx="4" ry="6" fill="#37315d"/><path d="M55 73 Q60 78 65 73" fill="none" stroke="#64558d" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="43" cy="68" r="5" fill="#eea9ca" opacity=".65"/><circle cx="78" cy="68" r="5" fill="#eea9ca" opacity=".65"/>
+            <path d="M20 39l-5-8m5 8 8-3" stroke="#a895d9" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="home-creature home-creature-mizu" aria-hidden="true">
+          <svg viewBox="0 0 120 120" role="presentation">
+            <defs><linearGradient id="mizu-home" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#baf1e9"/><stop offset="1" stop-color="#63bdc9"/></linearGradient></defs>
+            <path d="M18 65 Q7 52 19 43 Q25 37 34 43 Q42 18 66 25 Q91 28 89 51 Q108 53 102 72 Q98 91 76 91 L39 91 Q18 88 18 65Z" fill="url(#mizu-home)"/>
+            <path d="M32 47Q17 30 12 43Q8 55 30 59M88 48Q105 31 111 44Q115 56 92 60" fill="#83d4d5" stroke="#4ca9b6" stroke-width="2"/>
+            <ellipse cx="47" cy="60" rx="3.5" ry="5" fill="#224b62"/><ellipse cx="72" cy="60" rx="3.5" ry="5" fill="#224b62"/><path d="M55 72Q60 76 65 72" fill="none" stroke="#397e8c" stroke-width="2.3" stroke-linecap="round"/>
+            <circle cx="34" cy="27" r="5" fill="none" stroke="#8edbdb" stroke-width="2"/><circle cx="99" cy="22" r="3" fill="none" stroke="#8edbdb" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="home-creature home-creature-mori" aria-hidden="true">
+          <svg viewBox="0 0 120 120" role="presentation">
+            <defs><linearGradient id="mori-home" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5e8b9"/><stop offset="1" stop-color="#83ae80"/></linearGradient></defs>
+            <path d="M60 22Q47 9 42 22Q38 31 48 40M60 22Q73 8 79 22Q83 31 72 40" fill="none" stroke="#788f61" stroke-width="5" stroke-linecap="round"/>
+            <path d="M21 66Q17 42 39 38Q52 23 68 37Q91 33 99 55Q108 82 83 94Q59 106 35 93Q20 85 21 66Z" fill="url(#mori-home)"/>
+            <ellipse cx="47" cy="65" rx="3.5" ry="5" fill="#344a3d"/><ellipse cx="72" cy="65" rx="3.5" ry="5" fill="#344a3d"/><path d="M54 78Q60 82 66 78" fill="none" stroke="#536f51" stroke-width="2.3" stroke-linecap="round"/>
+            <path d="M92 37q9-13 17-4q-3 13-17 12q-4-3 0-8Z" fill="#93be82"/>
+          </svg>
+        </div>
+        <div class="home-creature home-creature-drackar" aria-hidden="true">
+          <svg viewBox="0 0 140 120" role="presentation">
+            <defs><linearGradient id="drackar-home" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#526783"/><stop offset="1" stop-color="#172536"/></linearGradient></defs>
+            <path d="M42 42Q12 10 12 55Q16 77 46 71M97 42Q127 10 128 55Q124 77 94 71" fill="#263a54" stroke="#6484aa" stroke-width="2.5"/>
+            <path d="M42 39L34 17Q48 20 55 37M86 37Q94 20 108 17L99 43" fill="#344a67" stroke="#6684aa" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M28 66Q27 37 54 34Q70 25 87 37Q111 45 107 70Q102 98 70 99Q36 99 28 66Z" fill="url(#drackar-home)"/>
+            <ellipse cx="53" cy="65" rx="4" ry="5" fill="#a8d9f1"/><ellipse cx="81" cy="65" rx="4" ry="5" fill="#a8d9f1"/><path d="M61 78Q68 74 75 78" fill="none" stroke="#8aa9cc" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M70 97q10 14 22 4" fill="none" stroke="#526e91" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="home-decoration deco-star" aria-hidden="true">✦</div>
+        <div class="home-decoration deco-flower" aria-hidden="true">✿</div>
+        <div class="home-decoration deco-spark" aria-hidden="true">✧</div>
+        <div class="home-hero">
+          <div class="eyebrow"><span>—</span> LIMEN APRESENTA <span>—</span></div>
+          <h1 id="home-title">Fazer contas fica mais leve<br>com um <span>amiguinho.</span></h1>
+          <p class="home-subtitle">Um companheirinho para acompanhar seus cálculos.</p>
+          <button class="start-button" id="start-button" type="button">
+            <span>VAMOS CALCULAR</span><span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- TELA 2: SELEÇÃO DE DIMENSÕES -->
+      <section class="screen selection-screen" id="screen-selection" aria-labelledby="selection-title" hidden>
+        <div class="screen-heading">
+          <button class="back-link" id="back-home" type="button"><span aria-hidden="true">←</span> Início</button>
+          <div class="eyebrow"><span>✦</span> QUATRO MUNDOS, QUATRO COMPANHEIROS <span>✦</span></div>
+          <h1 id="selection-title">Qual mundo vamos <span>visitar?</span></h1>
+          <p>Cada dimensão tem seu próprio jeitinho, sua magia e um amigo esperando por você.</p>
+        </div>
+        <div class="dimension-grid" id="dimension-grid">
+          <button class="dimension-card fairy-card" type="button" data-world-choice="nubi">
+            <span class="card-sky sky-fairy" aria-hidden="true"><i>✦</i><i>🦋</i><i>✿</i><i>✧</i></span>
+            <span class="creature-token token-nubi" aria-hidden="true"><span class="token-face"><i></i><i></i><b>⌣</b></span></span>
+            <span class="dimension-type">DIMENSÃO 01 · MAGIA E FLORES</span>
+            <span class="dimension-name">Fadas</span>
+            <span class="dimension-mascot">Nubi <span>✧</span></span>
+            <span class="dimension-description">Um lugar delicado, cheio de luz, flores e pequenos encantos.</span>
+            <span class="dimension-enter">ENTRAR NA DIMENSÃO <b>↗</b></span>
+          </button>
+
+          <button class="dimension-card ocean-card" type="button" data-world-choice="mizu">
+            <span class="card-sky sky-ocean" aria-hidden="true"><i>〜</i><i>🫧</i><i>🐟</i><i>◦</i></span>
+            <span class="creature-token token-mizu" aria-hidden="true"><span class="token-gills">‹‹</span><span class="token-face"><i></i><i></i><b>ᴗ</b></span><span class="token-gills right">››</span></span>
+            <span class="dimension-type">DIMENSÃO 02 · MAR E DESCOBERTAS</span>
+            <span class="dimension-name">Oceano</span>
+            <span class="dimension-mascot">Mizu <span>〜</span></span>
+            <span class="dimension-description">Um oceano tranquilo, com bolhas, corais e surpresas escondidas.</span>
+            <span class="dimension-enter">ENTRAR NA DIMENSÃO <b>↗</b></span>
+          </button>
+
+          <button class="dimension-card forest-card" type="button" data-world-choice="mori">
+            <span class="card-sky sky-forest" aria-hidden="true"><i>🍃</i><i>✦</i><i>🍄</i><i>✧</i></span>
+            <span class="creature-token token-mori" aria-hidden="true"><span class="token-horns">♧</span><span class="token-face"><i></i><i></i><b>⌣</b></span></span>
+            <span class="dimension-type">DIMENSÃO 03 · NATUREZA E SOSSEGO</span>
+            <span class="dimension-name">Bosque</span>
+            <span class="dimension-mascot">Mori <span>❀</span></span>
+            <span class="dimension-description">Uma floresta viva, com vagalumes, cogumelos e magia natural.</span>
+            <span class="dimension-enter">ENTRAR NA DIMENSÃO <b>↗</b></span>
+          </button>
+
+          <button class="dimension-card shadow-card" type="button" data-world-choice="drackar">
+            <span class="card-sky sky-shadow" aria-hidden="true"><i>☾</i><i>✦</i><i>◆</i><i>✧</i></span>
+            <span class="creature-token token-drackar" aria-hidden="true"><span class="token-horns">⌁</span><span class="token-face"><i></i><i></i><b>⌁</b></span></span>
+            <span class="dimension-type">DIMENSÃO 04 · NOITE E MISTÉRIO</span>
+            <span class="dimension-name">Sombria</span>
+            <span class="dimension-mascot">Drackar <span>◆</span></span>
+            <span class="dimension-description">Um reino noturno de cristais, névoa azul e pequenas chamas.</span>
+            <span class="dimension-enter">ENTRAR NA DIMENSÃO <b>↗</b></span>
+          </button>
+        </div>
+        <p class="selection-footnote"><span>✦</span> Você pode trocar de dimensão quando quiser.</p>
+      </section>
+
+      <!-- TELA 3: UNIVERSO + CALCULADORA -->
+      <section class="screen world-screen" id="screen-world" aria-labelledby="world-title" hidden>
+        <div class="world-toolbar">
+          <button class="back-link" id="back-selection" type="button"><span aria-hidden="true">←</span> Dimensões</button>
+          <div class="world-title-wrap">
+            <span class="world-kicker" id="world-kicker">DIMENSÃO DAS FADAS</span>
+            <h1 id="world-title">Bem-vinda ao mundo de Nubi <span>✧</span></h1>
+          </div>
+          <div class="toolbar-actions">
+            <button class="settings-button" id="open-settings" type="button" aria-haspopup="dialog" aria-controls="settings-panel"><span aria-hidden="true">⚙</span><span>Aparência</span></button>
+          </div>
+        </div>
+
+        <div class="world-ambience" id="world-ambience" aria-hidden="true"></div>
+
+        <section class="workspace" aria-label="Calculadora e companheiro da dimensão">
+          <article class="buddy-card">
+            <div class="buddy-card-glow" aria-hidden="true"></div>
+            <div class="card-decoration-layer buddy-decoration-layer" id="buddy-decoration-layer" aria-hidden="true"></div>
+            <div class="buddy-topline">
+              <div>
+                <span class="card-kicker">SEU PEQUENO COMPANHEIRO</span>
+                <h2 id="buddy-name">Nubi <span class="name-sparkle">✧</span></h2>
+              </div>
+              <div class="mood-pill" aria-live="polite"><span class="mood-indicator"></span><span id="mood-label">nas nuvens</span></div>
+            </div>
+
+            <div class="mascot-stage" id="mascot-stage" aria-label="Personagem 3D da dimensão">
+              <div class="mascot-loading" id="mascot-fallback"><span class="loading-orbit">✧</span><span>chamando nosso amiguinho...</span></div>
+            </div>
+            <div class="mascot-drag-hint" aria-hidden="true"><span>↻</span> arraste para girar · toque para interagir</div>
+            <div class="buddy-tools" aria-label="Outras brincadeiras com o mascote">
+              <button class="buddy-tool-button" id="pet-button" type="button"><span aria-hidden="true">♡</span> Fazer carinho</button>
+              <button class="buddy-tool-button" id="spin-button" type="button"><span aria-hidden="true">↻</span> Girar 360°</button>
+            </div>
+
+            <div class="buddy-message" aria-live="polite"><span class="message-star">✦</span><p id="buddy-message">Que bom ter você por aqui!</p><span class="message-star">✦</span></div>
+            <button class="play-button" id="play-button" type="button"><span class="play-button-icon" aria-hidden="true">♡</span><span id="play-button-label">Toque aqui e ganhe uma chuva de corações</span><span class="play-button-arrow" aria-hidden="true">↗</span></button>
+            <div class="buddy-card-footer"><span id="buddy-world-caption">feito de nuvens e curiosidade</span><span class="footer-hearts" id="buddy-footer-symbol">♡ ✧ ♡</span></div>
+          </article>
+
+          <article class="calculator-card">
+            <div class="card-decoration-layer calculator-decoration-layer" id="calculator-decoration-layer" aria-hidden="true"></div>
+            <div class="calculator-heading"><div><span class="card-kicker">VAMOS BRINCAR COM OS NÚMEROS</span><h2>Calculadora</h2></div><span class="calculator-icon" aria-hidden="true">✳</span></div>
+            <div class="calculator-display" aria-label="Visor da calculadora">
+              <p class="expression" id="expression" aria-live="polite" aria-atomic="true"></p>
+              <output class="display-value" id="display" aria-live="polite" aria-atomic="true">0</output>
+            </div>
+            <div class="keypad" id="keypad" aria-label="Teclado da calculadora">
+              <button class="key key-utility" type="button" data-action="clear" aria-label="Limpar tudo">AC</button>
+              <button class="key key-utility" type="button" data-action="sign" aria-label="Inverter sinal">+/−</button>
+              <button class="key key-utility" type="button" data-action="percent" aria-label="Porcentagem">%</button>
+              <button class="key key-operator" type="button" data-value="/" aria-label="Dividir">÷</button>
+              <button class="key" type="button" data-value="7">7</button><button class="key" type="button" data-value="8">8</button><button class="key" type="button" data-value="9">9</button><button class="key key-operator" type="button" data-value="*" aria-label="Multiplicar">×</button>
+              <button class="key" type="button" data-value="4">4</button><button class="key" type="button" data-value="5">5</button><button class="key" type="button" data-value="6">6</button><button class="key key-operator" type="button" data-value="-" aria-label="Subtrair">−</button>
+              <button class="key" type="button" data-value="1">1</button><button class="key" type="button" data-value="2">2</button><button class="key" type="button" data-value="3">3</button><button class="key key-operator" type="button" data-value="+" aria-label="Somar">+</button>
+              <button class="key key-zero" type="button" data-value="0">0</button><button class="key" type="button" data-action="decimal" aria-label="Vírgula decimal">,</button><button class="key key-utility key-delete" type="button" data-action="backspace" aria-label="Apagar último dígito">⌫</button><button class="key key-equals" type="button" data-action="equals" aria-label="Calcular resultado">=</button>
+            </div>
+            <div class="calculator-footer">
+              <span>pequenos passos, grandes resultados</span>
+              <span class="calculator-brand-mark">✦ LIMEN ✦</span>
+            </div>
+          </article>
+        </section>
+        <div class="world-bottomline">
+          <span id="world-tip">Um pouquinho de magia em cada conta.</span>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="global-footer">
+      <span class="footer-credit">CRIADO COM UM POUCO DE IMAGINAÇÃO</span>
+      <span class="signature-lockup"><span>© LIMEN LAB CRIATIVO</span><small class="creator-signature">Lívia Garcia</small></span>
+      <button class="music-toggle music-toggle-footer" id="music-toggle" type="button" aria-pressed="true" aria-label="Silenciar música" title="Silenciar música">
+        <span class="music-toggle-icon" aria-hidden="true">♫</span><span id="music-toggle-label">Som ligado</span>
+      </button>
+    </footer>
+  </div>
+
+  <div class="celebration-layer" id="celebration-layer" aria-hidden="true"></div>
+  <div class="sr-only" id="interaction-status" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="settings-backdrop" hidden>
+    <section class="settings-panel" id="settings-panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="settings-heading"><div><span class="card-kicker">DEIXE DO SEU JEITINHO</span><h2 id="settings-title">Personalizar aparência</h2></div><button class="close-settings" id="close-settings" type="button" aria-label="Fechar configurações">×</button></div>
+      <p class="settings-description">Escolha uma paleta para esta dimensão. Você pode mudar quando quiser.</p>
+      <div class="palette-options" id="palette-options" role="group" aria-label="Paletas de cores">
+        <button class="palette-option is-selected" type="button" data-palette-choice="original"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Original</b><small>A identidade de cada dimensão</small></span><span class="palette-check">✓</span></button>
+        <button class="palette-option" type="button" data-palette-choice="quentes"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Quentes</b><small>Coral, pêssego e âmbar</small></span><span class="palette-check">✓</span></button>
+        <button class="palette-option" type="button" data-palette-choice="frias"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Frias</b><small>Azuis, águas e tons glaciais</small></span><span class="palette-check">✓</span></button>
+        <button class="palette-option" type="button" data-palette-choice="pastel"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Pastel</b><small>Cores suaves e delicadas</small></span><span class="palette-check">✓</span></button>
+      </div>
+      <div class="settings-note"><span>✧</span> A mudança altera a atmosfera visual sem trocar o seu companheiro.</div>
+    </section>
+  </div>
+</body>
+</html>

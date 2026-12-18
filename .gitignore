@@ -1,0 +1,13 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Arquivos locais do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/

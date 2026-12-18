@@ -1,0 +1,24 @@
+LITTLE BUDDY — LIMEN LAB CRIATIVO
+AVISO DE DIREITOS AUTORAIS E PERMISSÃO DE USO PESSOAL
+
+Copyright © 2026 Lívia Garcia. Todos os direitos reservados.
+
+O código-fonte, a organização original da aplicação, os textos, a identidade visual, os nomes e conceitos específicos dos personagens, as ilustrações originais e os elementos gráficos autorais deste projeto pertencem à sua criadora, salvo componentes de terceiros identificados em seus próprios avisos de licença.
+
+PERMISSÃO LIMITADA
+A criadora permite que pessoas interessadas visualizem este repositório, baixem uma cópia e executem o projeto localmente para avaliação pessoal, estudo e uso educacional não comercial, desde que mantenham os avisos de autoria.
+
+SEM AUTORIZAÇÃO EXPRESSA E ESCRITA DA CRIADORA, NÃO É PERMITIDO:
+- republicar ou distribuir o projeto, integralmente ou em partes, fora das permissões decorrentes da plataforma;
+- apresentar o código, a interface, os textos, os mascotes ou a identidade visual como criação própria;
+- remover, ocultar ou alterar avisos de autoria e créditos;
+- vender, licenciar, sublicenciar ou explorar comercialmente o projeto ou seus elementos autorais;
+- criar uma versão derivada para publicação ou distribuição.
+
+CONDIÇÕES DA PLATAFORMA
+Este aviso não elimina as permissões que o GitHub concede a seus usuários nos termos de serviço quando um repositório é público, incluindo visualizar e fazer fork dentro do GitHub. A publicação pública, portanto, não impede tecnicamente que alguém copie o repositório. Consulte os Termos de Serviço do GitHub e a documentação sobre licenciamento de repositórios antes de publicar.
+
+COMPONENTES DE TERCEIROS
+Bibliotecas, fontes e outros componentes de terceiros continuam sujeitos às respectivas licenças e termos. Este aviso não altera nem substitui essas licenças.
+
+Para solicitar autorização adicional, entre em contato com a criadora pelos canais oficiais informados no perfil do projeto.
