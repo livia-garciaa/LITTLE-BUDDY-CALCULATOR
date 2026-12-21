@@ -1,8 +1,33 @@
-# Little Buddy Calculator
+<div align="center">
 
-Projeto 001 do LIMEN Lab Criativo · Lívia Garcia
+<a href="https://github.com/livia-garciaa"><img src="https://raw.githubusercontent.com/livia-garciaa/livia-garciaa/main/limen-banner.png" width="560" alt="LIMEN · Lab Criativo"></a>
 
-Escolha um companheiro para fazer contas. A Nubi mora na floresta das fadas, o Mizu nos mares, a Mori no bosque encantado e o Drackar no reino de gelo.
+# ✦ LITTLE BUDDY CALCULATOR ✦
+
+Quatro universos encantados, quatro companheiros e uma maneira mais leve de fazer contas.
+
+**LIMEN · Lab Criativo** &nbsp;·&nbsp; Calculadora interativa &nbsp;·&nbsp; 2026
+
+[**✧ Acessar o projeto**](https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/) &nbsp;·&nbsp; [**Ver código-fonte**](https://github.com/livia-garciaa/LITTLE-BUDDY-CALCULATOR/tree/main) &nbsp;·&nbsp; [**Baixar ZIP**](https://github.com/livia-garciaa/LITTLE-BUDDY-CALCULATOR/archive/refs/heads/main.zip)
+
+<a href="https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Bosque encantado · Mori"></a>
+
+[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+
+<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
+
+</div>
+
+<details>
+<summary>✧ Mais imagens do projeto</summary>
+<br>
+<table align="center">
+<tr><td align="center"><img src="docs/apresentacao/selecao.jpg" alt="Seleção de universos" width="420"><br><sub>Seleção de universos</sub></td><td align="center"><img src="docs/apresentacao/fadas.jpg" alt="Fadas · Nubi" width="420"><br><sub>Fadas · Nubi</sub></td></tr>
+<tr><td align="center"><img src="docs/apresentacao/mares.jpg" alt="Mares · Mizu" width="420"><br><sub>Mares · Mizu</sub></td><td align="center"><img src="docs/apresentacao/gelo.jpg" alt="Gelo · Drackar" width="420"><br><sub>Gelo · Drackar</sub></td></tr>
+</table>
+</details>
+
+---
 
 ## Como abrir
 
@@ -14,7 +39,9 @@ Extraia o ZIP, abra a pasta **LITTLE BUDDY CALCULATOR** e dê dois cliques em `i
 - O botão de som controla a música da abertura e seleção, os ambientes e os efeitos de toque. Caso o navegador restrinja a reprodução automática, toque em **Ativar som**. Ao entrar num universo, o ambiente muda para o cenário escolhido. A escolha fica salva quando o navegador permite.
 - O navegador usa WebGL para os modelos 3D. Se esse recurso estiver indisponível, exibe ilustrações com interações simplificadas. A preferência do sistema por menos movimento também reduz os efeitos.
 
-## Estrutura do projeto
+## ✧ Estrutura do projeto
+
+Comece por `index.html`, depois leia `js/calculadora.js` para acompanhar a lógica das operações. As interações, animações, modelos e sons estão em módulos separados.
 
 | Arquivo | Função |
 | --- | --- |
@@ -37,7 +64,7 @@ As ilustrações estão em `assets/images` e os sons em `assets/sounds`. A bibli
 
 Ao trocar uma imagem WebP ou um arquivo fauna-*.mp3, execute `python ferramentas/gerar.py` na raiz com Python 3. O comando atualiza as imagens incorporadas e cria uma versão independente em `dist/Little-Buddy.html`. No Windows, também é possível usar `py ferramentas/gerar.py`. Depois de mudar o código, abra o próprio `index.html` para testar. Execute o gerador novamente para atualizar a cópia independente.
 
-Para usar o GitHub Pages, mantenha `index.html` na raiz junto de `assets`, `css`, `js`, `gerado` e `vendor`. Preserve os nomes e as maiúsculas. Mantenha a pasta oculta `.git` do seu repositório local. Ela guarda o histórico e fica fora deste pacote.
+O projeto já está publicado pelo [GitHub Pages](https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/). Para atualizar, mantenha `index.html` na raiz junto de `assets`, `css`, `js`, `gerado` e `vendor`. Preserve os nomes e as maiúsculas. Mantenha a pasta oculta `.git` do seu repositório local. Ela guarda o histórico e fica fora deste pacote.
 
 ## Créditos
 
@@ -49,9 +76,6 @@ A [ficha de áudio](CREDITOS-AUDIO.md) reúne a origem das faixas, os créditos 
 
 Para conferir as contas e os arquivos do projeto, execute `node --test testes/calculadora.cjs testes/arquivos.cjs`. O navegador não precisa de Node.js para abrir a calculadora.
 
-## Documentação
+## Imagens e demonstração
 
-- [Guia de estudo](docs/ESTUDO.md)
-- [Gravações por universo](docs/GRAVACOES.md)
-- [Revisão técnica](docs/REVISAO-TECNICA.md)
-- [Resumo da revisão](STATUS-DA-REVISAO.md)
+As capturas e o vídeo de apresentação ficam em `docs/apresentacao/`, separados dos arquivos utilizados pela calculadora.
