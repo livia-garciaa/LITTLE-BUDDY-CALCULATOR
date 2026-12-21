@@ -12,19 +12,23 @@ Quatro universos encantados, quatro companheiros e uma maneira mais leve de faze
 
 <a href="https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Bosque encantado · Mori"></a>
 
-[▶ Assistir à demonstração (8 s)](https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+[▶ Assistir à demonstração (até 10 s · Full HD)](https://livia-garciaa.github.io/LITTLE-BUDDY-CALCULATOR/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
 
-<sub>Captura do projeto em execução · Demonstração sem áudio</sub>
+<sub>Captura do projeto em execução · Full HD (1920 × 1080) · Demonstração sem áudio</sub>
 
 </div>
 
-<details>
-<summary>✧ Mais imagens do projeto</summary>
-<br>
+## ✧ Os quatro universos
+
 <table align="center">
-<tr><td align="center"><img src="docs/apresentacao/selecao.jpg" alt="Seleção de universos" width="420"><br><sub>Seleção de universos</sub></td><td align="center"><img src="docs/apresentacao/fadas.jpg" alt="Fadas · Nubi" width="420"><br><sub>Fadas · Nubi</sub></td></tr>
-<tr><td align="center"><img src="docs/apresentacao/mares.jpg" alt="Mares · Mizu" width="420"><br><sub>Mares · Mizu</sub></td><td align="center"><img src="docs/apresentacao/gelo.jpg" alt="Gelo · Drackar" width="420"><br><sub>Gelo · Drackar</sub></td></tr>
+<tr><td align="center"><a href="docs/apresentacao/fadas.jpg"><img src="docs/apresentacao/fadas.jpg" alt="Fadas · Nubi" width="420"></a><br><sub>Fadas · Nubi</sub></td><td align="center"><a href="docs/apresentacao/mares.jpg"><img src="docs/apresentacao/mares.jpg" alt="Mares · Mizu" width="420"></a><br><sub>Mares · Mizu</sub></td></tr>
+<tr><td align="center"><a href="docs/apresentacao/bosque.jpg"><img src="docs/apresentacao/bosque.jpg" alt="Bosque Encantado · Mori" width="420"></a><br><sub>Bosque Encantado · Mori</sub></td><td align="center"><a href="docs/apresentacao/gelo.jpg"><img src="docs/apresentacao/gelo.jpg" alt="Gelo · Drackar" width="420"></a><br><sub>Gelo · Drackar</sub></td></tr>
 </table>
+
+<details>
+<summary>✧ Tela de seleção</summary>
+<br>
+<div align="center"><a href="docs/apresentacao/selecao.jpg"><img src="docs/apresentacao/selecao.jpg" alt="Seleção dos quatro universos" width="850"></a></div>
 </details>
 
 ---
