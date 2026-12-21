@@ -5,6 +5,7 @@ function asset(name) {
   const folder = name.endsWith('.mp3') ? 'sounds' : 'images';
   // URLs absolutas evitam resolver imagens relativas dentro de css/style.css.
   const url = new URL('assets/' + folder + '/' + name, document.baseURI);
-  if (name === 'Nubi.webp' || name.startsWith('fada-')) url.searchParams.set('v', 'jardim-r5');
+  if (name === 'Nubi.webp') url.searchParams.set('v', 'abertura-r6');
+  else if (name.startsWith('fada-')) url.searchParams.set('v', 'jardim-r5');
   return url.href;
 }

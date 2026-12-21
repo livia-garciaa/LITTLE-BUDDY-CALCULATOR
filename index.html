@@ -10,11 +10,16 @@
       content="Little Buddy Calculator — quatro universos encantados para fazer contas com seus companheiros."
     />
     <title>Little Buddy Calculator | LIMEN</title>
-    <link rel="stylesheet" href="css/style.css?v=20261221-r4" />
+    <link rel="preload" as="image" href="assets/images/Nubi.webp?v=abertura-r6" fetchpriority="high" />
+    <link rel="stylesheet" href="css/style.css?v=20261221-r6" />
   </head>
   <body data-screen="home" data-world="nubi">
     <div id="landscape" aria-hidden="true"><canvas id="world-art"></canvas></div>
-    <div id="seasons" aria-hidden="true"></div>
+    <div id="seasons" data-view="0" aria-hidden="true">
+      <div class="opening-landscape">
+        <img src="assets/images/Nubi.webp?v=abertura-r6" alt="" fetchpriority="high" decoding="async" />
+      </div>
+    </div>
     <div class="shade" aria-hidden="true"></div>
     <header id="topbar">
       <button class="logo plain" id="brand-home" aria-label="Voltar ao início">
@@ -133,7 +138,7 @@
       }
     </script>
     <!-- fim-local -->
-    <script src="js/recursos.js?v=20261221-r4"></script>
+    <script src="js/recursos.js?v=20261221-r6"></script>
     <script src="vendor/three.min.js"></script>
     <script src="js/modelos.js?v=20261221-r4"></script>
     <script src="js/fauna.js?v=20261221-r4"></script>
@@ -143,6 +148,6 @@
     <script src="js/calculadora.js?v=20261221-r4"></script>
     <script src="js/particulas.js?v=20261221-r4"></script>
     <script src="js/mascotes.js?v=20261221-r4"></script>
-    <script src="js/app.js?v=20261221-r4"></script>
+    <script src="js/app.js?v=20261221-r6"></script>
   </body>
 </html>

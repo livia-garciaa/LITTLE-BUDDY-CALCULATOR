@@ -47,3 +47,16 @@ test('Créditos e licenças acompanham a cópia', () => {
   for (const nome of ['LICENSE.txt', 'vendor/LICENSE-three.txt', 'CREDITOS-AUDIO.md'])
     assert.ok(ler(nome).trim());
 });
+
+test('A paisagem de abertura começa a carregar antes dos scripts e usa a mesma URL', () => {
+  const html = ler('index.html');
+  const preload = html.match(/<link rel="preload" as="image" href="([^"]+)"[^>]*>/);
+  const imagem = html.match(/<div class="opening-landscape">\s*<img src="([^"]+)"/);
+  assert.ok(preload && imagem);
+  assert.equal(preload[1], imagem[1]);
+  assert.ok(html.indexOf(preload[0]) < html.indexOf('js/app.js'));
+  assert.ok(html.includes('id="seasons" data-view="0"'));
+  const versao = new URL(preload[1], 'https://example.org/').searchParams.get('v');
+  assert.ok(ler('js/recursos.js').includes("url.searchParams.set('v', '" + versao + "')"));
+  assert.ok(ler('css/style.css').includes('data:image/webp;base64,'));
+});

@@ -30,6 +30,13 @@ imagens = {k: v for k, v in arquivos.items() if k.endswith(".webp") or k.startsw
 
 html = (ROOT / "index.html").read_text(encoding="utf-8")
 html = re.sub(r"<!-- inicio-local -->.*?<!-- fim-local -->", "", html, flags=re.S)
+# O HTML independente não precisa buscar a paisagem em um arquivo externo.
+html = re.sub(r'<link rel="preload" as="image" href="assets/images/Nubi.webp[^"]*"[^>]*>', "", html)
+html = re.sub(
+    r'src="assets/images/Nubi.webp(?:\?[^"]+)?"',
+    lambda _: 'src="' + arquivos["Nubi.webp"] + '"',
+    html,
+)
 css = (ROOT / "css/style.css").read_text(encoding="utf-8")
 html = re.sub(
     r'<link[^>]+href="css/style.css(?:\?[^"]+)?"[^>]*>', lambda _: f"<style>{css}</style>", html

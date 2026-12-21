@@ -121,15 +121,33 @@ function ajustarFaixas() {
 ajustarFaixas();
 telaPequena.addEventListener('change', ajustarFaixas);
 const seasons = byId('seasons');
-for (const w of worlds) {
-  let pane = document.createElement('div');
-  pane.style.backgroundImage = 'url("' + asset(w.name + '.webp') + '")';
+// A primeira paisagem já está no HTML e começa a carregar antes dos scripts.
+const paisagens = [seasons.querySelector('img')];
+let proximaPaisagem = 0;
+for (const w of worlds.slice(1)) {
+  const pane = document.createElement('div');
+  const imagem = new Image();
+  imagem.alt = '';
+  imagem.decoding = 'async';
+  imagem.fetchPriority = 'low';
+  imagem.src = asset(w.name + '.webp');
+  pane.append(imagem);
   seasons.append(pane);
+  paisagens.push(imagem);
 }
 function preview(i) {
-  seasons.dataset.view = i;
+  proximaPaisagem = i;
+  const imagem = paisagens[i];
+  // Não troca para uma paisagem ainda indisponível em conexões lentas.
+  if (i === 0 || (imagem.complete && imagem.naturalWidth)) {
+    seasons.dataset.view = i;
+  }
 }
-preview(0);
+paisagens.forEach((imagem, i) => {
+  imagem.addEventListener('load', () => {
+    if (proximaPaisagem === i) preview(i);
+  });
+});
 setInterval(() => {
   if (screen === 'home' && !document.hidden && !paused)
     preview((Number(seasons.dataset.view) + 1) % 4);
