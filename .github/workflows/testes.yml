@@ -16,10 +16,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Baixar o repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - name: Preparar Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '24'
+          package-manager-cache: false
       - name: Executar testes
         run: node --test testes/*.cjs
