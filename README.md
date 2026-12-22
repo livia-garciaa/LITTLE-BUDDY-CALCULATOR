@@ -80,6 +80,8 @@ A [ficha de áudio](CREDITOS-AUDIO.md) reúne a origem das faixas, os créditos 
 
 Para conferir as contas e os arquivos do projeto, execute `node --test testes/calculadora.cjs testes/arquivos.cjs`. O navegador não precisa de Node.js para abrir a calculadora.
 
+Os testes também são executados automaticamente em cada atualização da branch `main` e em pull requests pelo [GitHub Actions](https://github.com/livia-garciaa/LITTLE-BUDDY-CALCULATOR/actions).
+
 ## Imagens e demonstração
 
 As capturas e o vídeo de apresentação ficam em `docs/apresentacao/`, separados dos arquivos utilizados pela calculadora.
